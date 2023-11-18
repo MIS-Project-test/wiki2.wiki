@@ -1,4 +1,4 @@
 # Home
-- [Folder]
+- [Folder](folder)
 - [Another Page](another-page)
 
